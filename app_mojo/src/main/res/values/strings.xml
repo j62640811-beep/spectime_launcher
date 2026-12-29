@@ -117,7 +117,6 @@
     <string name="control_mouse">Sichqoncha</string>
     <string name="control_mouseoff">Sichqoncha: o‘chiq</string>
     <string name="control_mouseon">Sichqoncha: yoniq </string>
-
     <!-- MainActivity: Menu advanced controls -->
     <string name="control_forceclose">Majburan yopish</string>
     <string name="control_viewout">Loglarni ko‘rish</string>
