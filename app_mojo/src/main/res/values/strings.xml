@@ -126,7 +126,7 @@
     <string name="import_control_label">Boshqaruvni import qilish</string>
     <string name="import_control_invalid_file">Noto‘g‘ri yoki buzilgan fayl</string>
     <string name="import_control_import_button">boshqaruvni import qilish</string>
-    <string name="import_control_verifying_file">Fayl tekshirilmoqda, kuting va qayta urinib ko‘ring…</string>
+    <string name="import_control_verifying_file">Fayl tekshirilmoqda, kuting va qayta urinib ko‘ring</string>
     <string name="import_control_invalid_name">Noto‘g‘ri nom yoki fayl allaqachon mavjud</string>
     <string name="import_control_done">Import yakunlandi</string>
     <!--
