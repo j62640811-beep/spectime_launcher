@@ -10,44 +10,33 @@
     <!-- Login strings -->
     <string name="login_online_username_hint">Foydalanuvchi nomi (Nik)</string>
     <string name="login_online_login_label">Kirish</string>
-
     <!-- Hint -->
     <string name="hint_control_mapping">Menyuni ochish uchun tishli g‘ildirakni bosing ⚙\nSozlash uchun tugmani bosing: tahrirlash, o‘lchamini o‘zgartirish, o‘chirish yoki tugma biriktirish.</string>
-
     <!-- Warnings -->
     <string name="warning_remove_account">Ushbu akkaunt o‘chiriladi!</string>
-
     <!-- AlertDialog title -->
     <string name="alerttitle_installmod">Mod o‘rnatuvchini tanlang</string>
-
     <!-- Error messages -->
     <string name="error_fatal">Spectime Launcher kutilmaganda yopilib qoldi</string>
     <string name="error_no_version">Versiya tanlanmagan!</string>
     <string name="error_show_more">Ko‘proq ko‘rsatish</string>
     <string name="error_show_less">Kamroq ko‘rsatish</string>
-
     <!-- Toast messages -->
     <string name="toast_permission_denied">Xotiraga kirish ruxsati talab qilinadi!</string>
     <string name="toast_optifine_success">Muvaffaqiyatli o‘rnatildi</string>
     <!--
     <string name="toast_3">Chiqish</string>
     -->
-
     <!-- MCLauncherActivity: Tabs -->
     <string name="mcl_tab_wiki">Viki</string>
-
     <!-- MCLauncherActivity: Account status -->
-
     <!-- MCLauncherActivity: Strings -->
     <string name="mcl_launch_cleancache">Kesh fayllari tozalanmoqda</string>
     <string name="mcl_launch_downloading">%s yuklab olinmoqda</string>
     <string name="mcl_launch_downloading_progress">"%s yuklab olinmoqda (%.2f MB / %.2f MB)"</string>
     <string name="mcl_launch_download_assets">Resurslarni yuklashga tayyorlanmoqda</string>
-
     <string name="mcl_options">Sozlamalar</string>
     <string name="mcl_option_customcontrol">Maxsus boshqaruv</string>
-
-
     <string name="mcl_setting_title_use_surface_view">Muqobil yuza renderlashdan foydalanish</string>
     <string name="mcl_setting_subtitle_use_surface_view">GPU yuklamasi yuqori bo‘lganda unumdorlikni oshirishi mumkin.</string>
     <string name="mcl_setting_title_ignore_notch">Ekran kesigini (notch) e’tiborsiz qoldirish</string>
@@ -77,7 +66,6 @@
     <string name="mcl_setting_java_sandbox">Sandbox .jar ishga tushirish</string>
     <string name="mcl_setting_java_sandbox_subtitle">.jar faylini ishga tushirishda sandbox xavfsizlik menejerini boshqarish.</string>
     <string name="mcl_version_clone">Nusxalash</string>
-
     <!-- Global strings -->
     <string name="global_edit">Tahrirlash</string>
     <string name="global_error">Xato</string>
@@ -93,13 +81,11 @@
     <string name="global_select">Tanlash</string>
     <string name="global_retry">Qayta urinish</string>
     <string name="global_default">Standart</string>
-
     <!-- MainActivity: strings -->
     <string name="mcn_exit_title">Ilova/O‘yin %d kodi bilan yopildi, batafsil ma’lumot uchun latestlog.txt faylini tekshiring.</string>
     <string name="mcn_abort_title">Ilova/O‘yin majburan to‘xtatildi, batafsil ma’lumot uchun latestlog.txt faylini tekshiring</string>
     <string name="mcn_exit_confirm">Majburan yopishga ishonchingiz komilmi?</string>
     <string name="mcn_check_fail_vulkan_support">Zink (Vulkan) rendereri ushbu qurilmada qo‘llab-quvvatlanmaydi!</string>
-
     <!-- MainActivity: Control buttons -->
     <string name="control_chat">Chat</string>
     <string name="control_debug">Debug</string>
@@ -129,14 +115,10 @@
     <string name="import_control_verifying_file">Fayl tekshirilmoqda, kuting va qayta urinib ko‘ring</string>
     <string name="import_control_invalid_name">Noto‘g‘ri nom yoki fayl allaqachon mavjud</string>
     <string name="import_control_done">Import yakunlandi</string>
-    <!--
     <string name="control_more3"></string>
     <string name="control_more4"></string>
--->
-
     <string name="customctrl_toggle">Yoqib-o‘chiriladigan</string>
     <string name="customctrl_size">O‘lcham</string>
-
     <string name="customctrl_mapping">Tugma biriktirish</string>
     <string name="customctrl_orientation">Yo‘nalish</string>
     <string name="customctrl_background_bitmap">Fon rasmi</string>
@@ -145,17 +127,13 @@
     <string name="customctrl_corner_radius">Burchak yumaloqligi</string>
     <string name="customctrl_stroke_width">Chegara qalinligi</string>
     <string name="customctrl_stroke_color">Chegara rangi</string>
-
     <string name="customctrl_button_opacity">Tugma shaffofligi</string>
-
     <string name="customctrl_addbutton">Tugma qo‘shish</string>
     <string name="customctrl_addbutton_drawer">Tugmalar panelini qo‘shish</string>
     <string name="customctrl_addbutton_joystick">Joystik qo‘shish</string>
     <string name="customctrl_addsubbutton">Qo‘shimcha tugma qo‘shish</string>
-
     <string name="customctrl_selectdefault">Standart boshqaruvni tanlash</string>
     <string name="customctrl_export">Boshqaruvni eksport qilish</string>
-
     <string name="main_share_logs">Log faylini ulashish</string>
     <string name="main_install_jar_file">.jar faylini ishga tushirish</string>
     <string name="main_play">O‘ynash</string>
@@ -194,7 +172,6 @@
     <string name="multirt_delete_runtime">Muhitni o‘chirish</string>
     <string name="pvc_gameDirectory">O‘yin papkasi</string>
     <string name="pvc_jvmArgs">JVM argumentlari</string>
-
     <string name="preference_mouse_start_title">Virtual sichqoncha yoniq holda boshlash</string>
     <string name="preference_mouse_start_description">Bu parametr yoqilganda o‘yin boshida virtual sichqoncha ko‘rinadi.</string>
     <string name="preference_video_title">Video va renderer</string>
@@ -217,17 +194,14 @@
     <string name="preference_force_english_description">Dasturchilar nazarda tutgan asl matnlarni ko‘rish imkonini beradi. Qayta ishga tushirishni talab qiladi.</string>
     <string name="preference_edit_controls_title">Maxsus boshqaruvni tahrirlash</string>
     <string name="preference_edit_controls_summary">Boshqaruv tugmalarini o‘zingizga moslab sozlang.</string>>
-
     <string name="preference_category_gyro_controls">Giroskop boshqaruvi</string>
     <string name="preference_category_virtual_mouse">Virtual sichqoncha</string>
-
     <string name="preference_gyro_invert_x_axis">X o‘qini teskari qilish</string>
     <string name="preference_gyro_invert_y_axis">Y o‘qini teskari qilish</string>
     <string name="preference_gyro_invert_x_axis_description">Gorizontal o‘qni teskari aylantirish.</string>
     <string name="preference_gyro_invert_y_axis_description">Vertikal o‘qni teskari aylantirish.</string>
     <string name="preference_gyro_smoothing_title">Giroskopni silliqlashni yoqish</string>
     <string name="preference_gyro_smoothing_description">Kechikish evaziga titrashni kamaytiradi.</string>
-
     <string name="preference_back_title">Oldingi ekranga qaytish</string>
     <string name="unnamed">Nomsiz</string>
     <string name="profiles_latest_snapshot">Eng so‘nggi snapshot</string>
@@ -274,7 +248,7 @@
     <string name="preference_gyro_sample_rate_description">Giroskop boshqaruvida unumdorlik muammolari bo‘lsa, buni oshiring.</string>
     <string name="microsoft_login_retry_later">So‘rovlar juda ko‘p, birozdan keyin qayta urinib ko‘ring.</string>
     <string name="microsoft_login_generic">Xato: %s</string>
-        <string name="storage_required">Spectime Launcher tashqi xotira ulangan bo‘lishini talab qiladi. Iltimos, uni qayta ulang va ilovani qayta ishga tushiring.</string>
+    <string name="storage_required">Spectime Launcher tashqi xotira ulangan bo‘lishini talab qiladi. Iltimos, uni qayta ulang va ilovani qayta ishga tushiring.</string>
     <string name="mcl_setting_title_buttonallcaps">Tugma yozuvlarida faqat bosh harflardan foydalanish</string>
     <string name="mcl_setting_subtitle_buttonallcaps">Boshqaruv tugmalarida kichik harflardan foydalanishni istasangiz, buni o‘chiring.</string>
     <string name="create_instance">Yangi profil (instance) yaratish</string>
@@ -294,16 +268,14 @@
     <string name="preference_wipe_controller_description">Barcha kontroller tugma bog‘lamalarini asl holiga qaytaradi.</string>
     <string name="preference_deadzone_scale_title">Kontroller o‘lik zonasi (deadzone)</string>
     <string name="preference_deadzone_scale_description">Kontroller stiklari sezgirligini o‘zgartirish.</string>
-
     <string name="preference_microphone_access_title">Mikrofonga ruxsat berish</string>
     <string name="preference_microphone_access_description">O‘yin ichidagi ovozli chat modlari uchun mikrofondan foydalanishga ruxsat beradi.</string>
-
     <string name="preference_force_big_core_title">Katta protsessor yadrolarini majburlash</string>
     <string name="preference_force_big_core_description">O‘yinni qurilmaning eng kuchli yadrolarida ishlashga majbur qiladi.</string>
     <string name="version_select_hint">Versiyani tanlang</string>
     <string name="forge_dl_progress">Forge yuklab olinmoqda: %s</string>
     <string name="forge_dl_searching">Forge versiyalari qidirilmoqda...</string>
-        <string name="modloader_dl_failed_to_load_list">Versiyalar ro‘yxatini yuklab bo‘lmadi</string>
+    <string name="modloader_dl_failed_to_load_list">Versiyalar ro‘yxatini yuklab bo‘lmadi</string>
     <string name="forge_dl_no_installer">Kechirasiz, bu versiya uchun Forge o‘rnatuvchisi topilmadi</string>
     <string name="forge_dl_select_version">Forge versiyasini tanlang</string>
     <string name="neoforge_dl_no_installer">Kechirasiz, bu versiya uchun NeoForge o‘rnatuvchisi topilmadi</string>
@@ -326,20 +298,15 @@
     <string name="of_dl_failed_to_scrape">OptiFine versiyalarini olib bo‘lmadi</string>
     <string name="of_dl_progress">%s yuklab olinmoqda</string>
     <string name="mod_dl_install_optifine">OptiFine o‘rnatish</string>
-
-
     <string name="hint_search_modpack">Modpak qidirish...</string>
-
     <string name="preference_vulkan_driver_system_title">Tizim Vulkan drayverini majburlash</string>
     <string name="preference_vulkan_driver_system_description">Zink o‘rniga telefonning o‘z Vulkan drayveridan foydalanadi.</string>
     <string name="generic_install">O‘rnatish</string>
     <string name="generic_apply">Qo‘llash</string>
     <string name="generic_debug">Debug</string>
-
     <string name="search_modpack_no_result">Modpaklar topilmadi</string>
     <string name="search_modpack_error">Modpaklarni yuklab bo‘lmadi</string>
     <string name="search_modpack_download_error">Modpakni yuklab olishda xatolik yuz berdi</string>
-
     <string name="modpack_download_downloading_metadata">Modpak metama’lumotlari yuklab olinmoqda</string>
     <string name="modpack_download_downloading_mods">Modlar yuklab olinmoqda</string>
     <string name="modpack_download_downloading_mods_progress">Modlar yuklab olinmoqda (%d/%d)</string>
@@ -505,7 +472,7 @@
     <string name="preference_alsoft_opensl_summary">ALSoft-da Oboe o‘rniga majburan OpenSL-ni yoqadi. Ayrim qurilmalarda ovoz yozish muammolarini tuzatishi mumkin.</string>
     <string name="preference_show_memory_warning_title">Xotira ogohlantirish oynasini ko‘rsatish</string>
     <string name="preference_show_memory_warning_summary">Yoqilganda, o‘yin ishga tushayotganda bo‘sh xotira ajratilgan xotiradan kam bo‘lsa, ogohlantirish oynasini ko‘rsatadi</string>
-        <string name="option_do_not_show_again">Boshqa ko‘rsatilmasin</string>
+    <string name="option_do_not_show_again">Boshqa ko‘rsatilmasin</string>
     <string name="loading_screen_title">O‘yin oynasi ochilishi kutilmoqda…</string>
     <string name="loading_screen_booted">Tayyor - %1$s da ishlamoqda!</string>
     <string name="loading_screen_warning">Agar shu yerda qotib qolgan bo‘lsangiz, o‘yin ishdan chiqqan bo‘lishi mumkin</string>
@@ -534,7 +501,7 @@
     <string name="mjdl_disk_error_subtitle_2">Java muhitini yangilagandan so‘ng profilni saqlab bo‘lmadi.</string>
     <string name="mjdl_download_error_title">Yuklab olish xatosi</string>
     <string name="mjdl_download_error_subtitle">Yuklab olish amalga oshmadi. Internet aloqasini va xotirada bo‘sh joy borligini tekshiring.</string>
-        <string name="mjdl_download_error_subtitle_2">Fayl tekshiruvi muvaffaqiyatsiz tugadi. Qayta urinib ko‘ring. Agar bu modlangan versiya bo‘lsa, qayta o‘rnatib ko‘ring.</string>
+    <string name="mjdl_download_error_subtitle_2">Fayl tekshiruvi muvaffaqiyatsiz tugadi. Qayta urinib ko‘ring. Agar bu modlangan versiya bo‘lsa, qayta o‘rnatib ko‘ring.</string>
     <string name="bta_configuring">BTA sozlanmoqda…</string>
     <string name="pref_blocklist_disable_title">Serverlar qora ro‘yxatini o‘chirish</string>
     <string name="pref_blocklist_disable_description">MC serverlar blok-ro‘yxati yuklanishining oldini oladi. Bu bloklangan serverlarda (masalan, 6b6t.org) o‘ynash imkonini beradi</string>
@@ -555,7 +522,6 @@
     <string name="driver_config_remove_failed">Drayver paketini o‘chirib bo‘lmadi</string>
     <string name="driver_progress_validate">Drayver paketi tekshirilmoqda</string>
     <string name="driver_progress_install">Drayver paketi o‘rnatilmoqda</string>
-
     <string name="pref_clean_partfiles_title">Yuklab olish keshini tozalash</string>
     <string name="pref_clean_partfiles_subtitle_wait">Chala yuklangan o‘yin fayllarini tozalash. Band qilingan joy hisoblanmoqda…</string>
     <string name="pref_clean_partfiles_subtitle">Chala yuklangan o‘yin fayllarini tozalash. %.2f MB joy band qilingan</string>
