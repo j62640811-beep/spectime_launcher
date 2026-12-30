@@ -135,7 +135,7 @@
     <string name="customctrl_selectdefault">Standart boshqaruvni tanlash</string>
     <string name="customctrl_export">Boshqaruvni eksport qilish</string>
     <string name="main_share_logs">Log faylini ulashish</string>
-    <string name="main_install_jar_file">jar faylini ishga tushirish</string>
+    <string name="main_install_jar_file">JAR faylini ishga tushirish</string>
     <string name="main_play">O\‘ynash</string>
     <string name="autoram_info_msg">Xotira %d MB qilib belgilandi</string>
     <string name="mcl_setting_check_libraries">Yuklab olingandan so\‘ng kutubxonalarni tekshirish</string>
